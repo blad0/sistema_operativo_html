@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sonic - El Erizo Azul</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #0f0f23 0%, #1a1a2e 50%, #16213e 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }  
+        
+        .container {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            max-width: 800px;
+            overflow: hidden;
+        }
+        
+        .hero {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        .hero h2 {
+            color: #00ffff;
+            font-size: 2.5em;
+            margin-bottom: 20px;
+            text-shadow: 0 0 10px #00ffff;
+        }
+        
+        .info-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin: 30px 0;
+        }
+        
+        .info-box {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            padding: 20px;
+            border-left: 4px solid #00ffff;
+            border-radius: 5px;
+            color: white;
+        }
+        
+        .info-box h3 {
+            color: #00ffff;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+        }
+        
+        .info-box ul {
+            list-style: none;
+        }
+        
+        .info-box li {
+            padding: 8px 0;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        .abilities {
+            background: linear-gradient(135deg, #00bfff 0%, #0080ff 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 10px;
+            margin: 30px 0;
+        }
+        
+        .ability-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+        
+        .ability {
+            background-color: rgba(0, 191, 255, 0.1);
+            padding: 15px;
+            border-radius: 5px;
+            border: 2px solid #ffd700;
+            text-align: center;
+            color: white;
+        }
+        
+        footer {
+            background-color: #0f0f23;
+            color: #00ffff;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            border-top: 4px solid #00ffff;
+        }
+        
+        .image-section {
+            text-align: center;
+            margin: 30px 0;
+        }
+        
+        .image-section h3 {
+            color: #00ffff;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+        <div class="container">
+    <header>
+        <h1>🌪️ SONIC</h1>
+        <p>El Erizo Azul Más Rápido del Mundo</p>
+    </header>
+        <div class="content">
+    <nav>
+        <a href="juegos.html">← Volver a Juegos</a>
+        <a href="index.html">Inicio</a>
+    </nav>
+    
+        <section class="hero">
+            <h2>Sonic the Hedgehog</h2>
+            <p>Conoce al icónico personaje de SEGA más rápido del universo digital</p>
+        </section>
+            
+        <section class="info-section">
+            <div class="info-box">
+                <h3>Información General</h3>
+                <ul>
+                    <li><strong>Nombre:</strong> Sonic the Hedgehog</li>
+                    <li><strong>Primera Aparición:</strong> 1991 (Sonic the Hedgehog)</li>
+                    <li><strong>Creador:</strong> Sega (Yuji Naka, Naoto Ohshima)</li>
+                    <li><strong>Edad:</strong> 15 años</li>
+                    <li><strong>Color:</strong> Azul eléctrico</li>
+                    <li><strong>Altura:</strong> 100 cm (3'3")</li>
+                    <li><strong>Peso:</strong> 35 kg (77 lbs)</li>
+                    <li><strong>Especie:</strong> Erizo antropomórfico</li>
+                </ul>
+            </div>
+            
+            <div class="info-box">
+                <h3>Personalidad</h3>
+                <ul>
+                    <li><strong>Característica Principal:</strong> Velocidad extrema</li>
+                    <li><strong>Lema:</strong> "Gotta go fast!"</li>
+                    <li><strong>Objetivo:</strong> Proteger el mundo del mal</li>
+                    <li><strong>Fortaleza:</strong> Velocidad supersónica</li>
+                    <li><strong>Debilidad:</strong> El agua (reduce su velocidad)</li>
+                    <li><strong>Amigos:</strong> Tails, Knuckles, Amy Rose</li>
+                    <li><strong>Enemigos:</strong> Dr. Eggman, Metal Sonic, entre otros.</li>
+                    <li><strong>Hobbies:</strong> Correr, comer chili dogs, salvar el mundo.</li>
+                    <li><strong>Rivales:</strong> Shadow the Hedgehog, Silver the Hedgehog.</li>
+                </ul>
+            </div>
+        </section>
+        
+        <section class="abilities">
+            <h3>Habilidades Especiales</h3>
+            <div class="ability-grid">
+                <div class="ability">
+                    <strong>Spin Dash</strong>
+                    <p>Giro en bola a alta velocidad</p>
+                </div>
+                <div class="ability">
+                    <strong>Super Sonic</strong>
+                    <p>Transformación invencible y poderosa, necesitando el poder de las 7 Esmeraldas del Caos.</p>
+                </div>
+                <div class="ability">
+                    <strong>Velocidad Supersónica</strong>
+                    <p>Más rápido que el sonido</p>
+                </div>
+            </div>
+        </section>
+        
+        <section class="image-section">
+            <h3>Sonic Image</h3>
+            <img src="sanic.jpg" alt="Sonic Character" style="width: 300px; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.3);">
+        </section>
+    </div>
+    
+    <footer>
+        <p>&copy; 2024 Sonic the Hedgehog - Sega</p>
+    </footer>
+    </div>
+</body>
+</html>
